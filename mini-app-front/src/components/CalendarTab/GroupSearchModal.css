@@ -1,0 +1,65 @@
+.group-search-modal {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.search-section {
+    padding: 0 0 16px 0;
+}
+
+.search-results {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 200px;
+    max-height: 400px;
+}
+
+.loading-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.groups-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.group-item:hover {
+    background: #eeeeee;
+}
+
+.group-item.selected {
+    background: #e3f2fd;
+    border: 1px solid #1976d2;
+}
+
+.group-info {
+    flex: 1;
+}
+
+.group-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.group-faculty {
+    font-size: 13px;
+    color: #666;
+}

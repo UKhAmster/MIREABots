@@ -1,0 +1,98 @@
+.schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.schedule-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.schedule-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
+}
+
+.schedule-item.active {
+    border: 2px solid #667eea;
+    background: #f5f7ff;
+}
+
+.schedule-info {
+    display: flex;
+    gap: 12px;
+    flex: 1;
+}
+
+.schedule-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.schedule-details {
+    flex: 1;
+}
+
+.schedule-name {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+    color: #333;
+}
+
+.schedule-meta {
+    font-size: 13px;
+    color: #666;
+    margin: 0 0 8px 0;
+}
+
+.schedule-groups {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.group-badge {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.group-badge.more {
+    background: #f5f5f5;
+    color: #666;
+}
+
+.schedule-delete-btn {
+    background: transparent;
+    border: none;
+    color: #d32f2f;
+    font-size: 20px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s;
+    flex-shrink: 0;
+    opacity: 0.6;
+}
+
+.schedule-delete-btn:hover {
+    background: #ffebee;
+    opacity: 1;
+    transform: scale(1.1);
+}

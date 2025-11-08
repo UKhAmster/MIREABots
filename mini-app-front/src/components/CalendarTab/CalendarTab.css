@@ -1,0 +1,173 @@
+.calendar-tab {
+    height: 100%;
+    overflow-y: auto;
+    padding-bottom: 80px;
+}
+
+.calendar-section {
+    background: white;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.day-schedule-section {
+    padding: 0 16px;
+    margin-bottom: 16px;
+}
+
+.schedule-form-section {
+    background: white;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+}
+
+.schedule-form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.schedule-form-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #005FF9;
+}
+
+.selected-groups-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.groups-search-results {
+    margin-top: 12px;
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.groups-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+    border-bottom: 1px solid #eee;
+}
+
+.group-item:last-child {
+    border-bottom: none;
+}
+
+.group-item:hover:not(.selected) {
+    background: #f5f5f5;
+}
+
+.group-item.selected {
+    background: #e3f2fd;
+}
+
+.group-info {
+    flex: 1;
+}
+
+.group-name {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.group-faculty {
+    font-size: 13px;
+    color: #666;
+}
+
+.group-selected-badge {
+    color: #1976d2;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.search-hint {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #999;
+    padding: 8px;
+    text-align: center;
+}
+
+.loading-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.form-actions {
+    margin-top: 24px;
+    display: flex;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.schedule-name-input {
+    flex: 1;
+    min-width: 0;
+}
+
+.saved-schedules-section {
+    padding: 0 16px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    color: black;
+}
+
+.section-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
